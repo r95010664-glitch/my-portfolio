@@ -1,0 +1,12 @@
+{
+  "name": "my-portfolio-project",
+  "version": "1.0.0",
+  "description": "Portfolio website backend and frontend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
